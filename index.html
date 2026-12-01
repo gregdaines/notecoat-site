@@ -31,12 +31,13 @@ html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--paper); color: var(--text); font: 400 19px/1.65 var(--serif); }
 .page { max-width: 760px; margin: 0 auto; padding: 28px 24px 40px; }
 
-/* masthead: Mount Moran over the name, centred, a double rule, the tagline in the same capitals */
+/* masthead: Mount Moran over the name, centred, a double rule, the tag line in the same capitals */
 .masthead { text-align: center; padding-bottom: 8px; }
 .masthead img { width: 210px; height: auto; display: block; margin: 0 auto 10px; }
 .masthead .name { font: 600 clamp(44px, 10vw, 72px)/1 var(--caps); letter-spacing: .068em; padding-left: .068em; color: var(--ink); margin: 0; }
 .masthead .dbl { width: 240px; max-width: 70%; height: 6px; margin: 16px auto 14px; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--ink); }
-.masthead .tag { font: 500 clamp(13px, 2.4vw, 16px)/1.3 var(--caps); letter-spacing: .2em; padding-left: .2em; text-transform: uppercase; color: var(--ink); margin: 0; }
+.masthead .tag { font: 500 clamp(13px, 2.4vw, 16px)/1.45 var(--caps); letter-spacing: .2em; padding-left: .2em; text-transform: uppercase; color: var(--ink); margin: 0; }
+.masthead .tag br { display: none; }
 
 main { padding-top: 56px; }
 .lead { font: 400 clamp(25px, 3.8vw, 34px)/1.25 var(--serif); color: var(--ink); letter-spacing: -.005em; margin: 0; max-width: 19em; }
@@ -61,11 +62,14 @@ main { padding-top: 56px; }
 .contact a:hover, .contact a:focus-visible { border-bottom-color: var(--ink); }
 
 footer { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 72px; padding-top: 16px; border-top: 1px solid var(--rule); font-size: 14px; color: var(--muted); }
+/* RESPECT YOUR MIND: only ever the last line of a page (Greg, 30 Nov 2026) */
+.signoff { text-align: center; margin: 30px 0 0; font: 500 clamp(13px, 2.4vw, 16px)/1.3 var(--caps); letter-spacing: .2em; padding-left: .2em; text-transform: uppercase; color: var(--ink); }
 
 @media (max-width: 600px) {
   body { font-size: 18px; }
   .page { padding: 20px 18px 32px; }
   .masthead img { width: 170px; }
+  .masthead .tag br { display: inline; }
   main { padding-top: 44px; }
   .company { font-size: 20px; margin-top: 36px; }
 }
@@ -77,7 +81,7 @@ footer { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wr
     <img src="img/moran.png" alt="" width="360" height="179">
     <p class="name">NOTECOAT</p>
     <div class="dbl"></div>
-    <p class="tag">Respect your mind</p>
+    <p class="tag">Leather covers and notebooks<br> made for hard use</p>
   </header>
 
   <main>
@@ -119,6 +123,7 @@ footer { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wr
     <span>Made in USA.</span>
     <span>&copy; 2026 NoteCoat</span>
   </footer>
+  <p class="signoff">Respect your mind</p>
 </div>
 <script>
 document.getElementById('notify').addEventListener('submit', function () {
